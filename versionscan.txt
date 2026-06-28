@@ -1,0 +1,15 @@
+# Nmap 7.99 scan initiated Sun Jun 28 12:51:35 2026 as: /data/data/com.termux/files/usr/bin/nmap -sV -o versionscan.txt 10.129.132.139
+Nmap scan report for 10.129.132.139
+Host is up (0.13s latency).
+Not shown: 994 closed tcp ports (conn-refused)
+PORT     STATE SERVICE     VERSION
+21/tcp   open  ftp         vsftpd 3.0.5
+22/tcp   open  ssh         OpenSSH 8.2p1 Ubuntu 4ubuntu0.13 (Ubuntu Linux; protocol 2.0)
+139/tcp  open  netbios-ssn Samba smbd 4
+445/tcp  open  netbios-ssn Samba smbd 4
+3128/tcp open  http-proxy  Squid http proxy 4.10
+3333/tcp open  http        Apache httpd 2.4.41 ((Ubuntu))
+Service Info: OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Jun 28 12:52:05 2026 -- 1 IP address (1 host up) scanned in 30.84 seconds

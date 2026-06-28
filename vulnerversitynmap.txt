@@ -1,0 +1,13 @@
+# Nmap 7.99 scan initiated Sun Jun 28 12:50:23 2026 as: /data/data/com.termux/files/usr/bin/nmap -o vulnerversitynmap.txt 10.129.132.139
+Nmap scan report for 10.129.132.139
+Host is up (0.13s latency).
+Not shown: 994 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+21/tcp   open  ftp
+22/tcp   open  ssh
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+3128/tcp open  squid-http
+3333/tcp open  dec-notes
+
+# Nmap done at Sun Jun 28 12:50:27 2026 -- 1 IP address (1 host up) scanned in 4.08 seconds
