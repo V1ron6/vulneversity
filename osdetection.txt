@@ -1,0 +1,32 @@
+# Nmap 7.99 scan initiated Sun Jun 28 12:56:33 2026 as: /data/data/com.termux/files/usr/bin/nmap -A -o osdetection.txt 10.129.132.139
+Nmap scan report for 10.129.132.139
+Host is up (0.13s latency).
+Not shown: 994 closed tcp ports (conn-refused)
+PORT     STATE SERVICE     VERSION
+21/tcp   open  ftp         vsftpd 3.0.5
+22/tcp   open  ssh         OpenSSH 8.2p1 Ubuntu 4ubuntu0.13 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   3072 cc:cc:30:a4:49:9b:db:bc:5b:9a:5b:6a:1e:ac:32:86 (RSA)
+|   256 f1:a4:df:5e:21:a5:7c:32:38:62:18:21:23:22:7f:76 (ECDSA)
+|_  256 f1:9b:68:bf:bd:88:66:87:eb:eb:7d:73:d4:f8:a9:39 (ED25519)
+139/tcp  open  netbios-ssn Samba smbd 4
+445/tcp  open  netbios-ssn Samba smbd 4
+3128/tcp open  http-proxy  Squid http proxy 4.10
+|_http-server-header: squid/4.10
+|_http-title: ERROR: The requested URL could not be retrieved
+3333/tcp open  http        Apache httpd 2.4.41 ((Ubuntu))
+|_http-server-header: Apache/2.4.41 (Ubuntu)
+|_http-title: Vuln University
+Service Info: OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+Host script results:
+| smb2-time: 
+|   date: 2026-06-28T12:57:29
+|_  start_date: N/A
+|_nbstat: NetBIOS name: , NetBIOS user: <unknown>, NetBIOS MAC: <unknown> (unknown)
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled but not required
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Jun 28 12:57:35 2026 -- 1 IP address (1 host up) scanned in 62.78 seconds

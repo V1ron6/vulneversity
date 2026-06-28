@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Sun Jun 28 12:54:00 2026 as: /data/data/com.termux/files/usr/bin/nmap -p-400 -o specificport.txt 10.129.132.139
+Nmap scan report for 10.129.132.139
+Host is up (0.15s latency).
+Not shown: 397 closed tcp ports (conn-refused)
+PORT    STATE SERVICE
+21/tcp  open  ftp
+22/tcp  open  ssh
+139/tcp open  netbios-ssn
+
+# Nmap done at Sun Jun 28 12:54:03 2026 -- 1 IP address (1 host up) scanned in 3.20 seconds
